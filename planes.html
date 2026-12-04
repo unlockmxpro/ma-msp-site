@@ -18,7 +18,7 @@
 <nav class="navbar">
   <div class="container">
     <a class="logo" href="index.html">MA<span>MSP</span></a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="site-nav">
       <li><a href="index.html">Inicio</a></li>
       <li><a href="ciberseguridad.html">Ciberseguridad</a></li>
       <li><a href="soluciones-moviles.html">Soluciones Móviles</a></li>
@@ -27,7 +27,9 @@
       <li><a href="contacto.html" class="btn-nav">Cotización</a></li>
       <li><a href="en/plans.html" class="lang-switch">EN</a></li>
     </ul>
-    <div class="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 
@@ -233,6 +235,7 @@
   <i class="fab fa-whatsapp"></i>
 </a>
 
+<script src="js/nav.js" defer></script>
 <script src="js/chat-widget.js" defer></script>
 </body>
 </html>
