@@ -697,7 +697,21 @@ body {
 .contact-form textarea:focus { border-color: var(--primary); }
 
 .contact-form textarea { resize: vertical; }
-.contact-form button { align-self: flex-start; }
+.contact-form button { align-self: flex-start; font-family: inherit; }
+.contact-form input[type="checkbox"] { width: auto; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.contact-form .form-actions { align-self: stretch; }
+.contact-form .form-actions .btn-primary,
+.contact-form .form-actions .btn-outline { align-self: auto; }
+.contact-status {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 500;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
 
 /* ===== COMPARISON TABLE ===== */
 .compare-wrap { overflow-x: auto; margin-top: 16px; }
@@ -819,4 +833,7 @@ body {
   .pricing-card.featured { transform: none; }
   .contact-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
+  .contact { padding-bottom: 160px; }
+  .form-actions .btn-primary,
+  .form-actions .btn-outline { width: 100%; }
 }
