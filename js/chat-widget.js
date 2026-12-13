@@ -2,25 +2,27 @@
   'use strict';
 
   const CHATBOT_URL = 'https://postiz.unlockmxpro.com/chatbot';
-  const SITE = document.documentElement.lang === 'en' ? 'msp' : 'unlock';
+  const SITE = document.documentElement.lang === 'en' ? 'en' : 'es';
   const POLL_INTERVAL = 4000;
 
   const T = {
-    msp: {
+    en: {
       title: 'MA MSP Support',
       subtitle: 'Typically replies instantly',
       placeholder: 'Ask us anything...',
       send: 'Send',
-      welcome: "Hi! I'm the MA MSP virtual assistant. How can I help you today?",
+      welcome: "Hi! I'm the MA MSP virtual assistant. How can I help with cybersecurity MSP services today?",
       telegram: 'Chat on Telegram',
+      fallback: 'Error — please try again or email info@mamsp.it.com.',
     },
-    unlock: {
+    es: {
       title: 'Soporte MA MSP',
       subtitle: 'Responde al instante',
       placeholder: 'Escríbenos lo que necesitas...',
       send: 'Enviar',
-      welcome: '¡Hola! Soy el asistente virtual de MA MSP. ¿En qué te ayudo hoy?',
+      welcome: '¡Hola! Soy el asistente virtual de MA MSP. ¿En qué te ayudo con ciberseguridad MSP hoy?',
       telegram: 'Chatear en Telegram',
+      fallback: 'Error — inténtalo de nuevo o escribe a info@mamsp.it.com.',
     },
   };
   const lang = T[SITE];
@@ -34,8 +36,8 @@
     #umx-chat-btn {
       position: fixed; bottom: 90px; right: 24px; z-index: 9998;
       width: 56px; height: 56px; border-radius: 50%;
-      background: linear-gradient(135deg, #2563eb, #38bdf8);
-      box-shadow: 0 4px 20px rgba(37,99,235,.45);
+      background: linear-gradient(135deg, #0f766e, #2dd4bf);
+      box-shadow: 0 4px 20px rgba(15,118,110,.4);
       border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
       transition: transform .2s;
     }
@@ -46,20 +48,20 @@
       background: #ef4444; color: white; font-size: 11px; font-weight: 700;
       width: 18px; height: 18px; border-radius: 50%; display: none;
       align-items: center; justify-content: center;
-      font-family: Inter, sans-serif;
+      font-family: "Source Sans 3", sans-serif;
     }
     #umx-chat-window {
       position: fixed; bottom: 156px; right: 24px; z-index: 9999;
       width: 360px; max-width: calc(100vw - 32px);
-      background: #fff; border-radius: 20px;
-      box-shadow: 0 8px 40px rgba(0,0,0,.18);
+      background: #fff; border-radius: 18px;
+      box-shadow: 0 8px 40px rgba(0,0,0,.16);
       display: none; flex-direction: column; overflow: hidden;
-      font-family: Inter, system-ui, sans-serif;
-      border: 1px solid #e2e8f0;
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      border: 1px solid #d7e0e8;
     }
     #umx-chat-window.open { display: flex; }
     #umx-chat-header {
-      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      background: linear-gradient(135deg, #0f766e, #2dd4bf);
       padding: 16px 18px; color: white; display: flex; align-items: center; gap: 12px;
     }
     #umx-chat-header .avatar {
@@ -77,36 +79,38 @@
     #umx-chat-close:hover { opacity: 1; }
     #umx-chat-messages {
       flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column;
-      gap: 10px; max-height: 340px; background: #f8fafc;
+      gap: 10px; max-height: 340px; background: #f3f6f8;
     }
-    .umx-msg { display: flex; flex-direction: column; max-width: 82%; }
-    .umx-msg.bot { align-self: flex-start; }
-    .umx-msg.user { align-self: flex-end; }
+    .umx-msg { display: flex; flex-direction: column; max-width: 85%; }
+    .umx-msg.user { align-self: flex-end; align-items: flex-end; }
+    .umx-msg.bot { align-self: flex-start; align-items: flex-start; }
     .umx-msg .bubble {
-      padding: 10px 14px; border-radius: 16px; font-size: .88rem; line-height: 1.5;
+      padding: 10px 13px; border-radius: 14px; font-size: .88rem; line-height: 1.45;
     }
-    .umx-msg.bot .bubble { background: white; color: #1e293b; border: 1px solid #e2e8f0; border-bottom-left-radius: 4px; }
-    .umx-msg.user .bubble { background: #2563eb; color: white; border-bottom-right-radius: 4px; }
-    .umx-msg .ts { font-size: .7rem; color: #94a3b8; margin-top: 3px; }
-    .umx-msg.user .ts { text-align: right; }
-    .umx-typing .bubble { display: flex; gap: 4px; align-items: center; padding: 12px 16px; }
+    .umx-msg.user .bubble { background: #0f766e; color: white; border-bottom-right-radius: 4px; }
+    .umx-msg.bot .bubble { background: white; color: #142033; border: 1px solid #d7e0e8; border-bottom-left-radius: 4px; }
+    .umx-msg .ts { font-size: .68rem; color: #5b6b7f; margin-top: 4px; }
+    .umx-typing .bubble { display: flex; gap: 4px; padding: 14px 16px; }
     .umx-typing .dot {
       width: 7px; height: 7px; border-radius: 50%; background: #94a3b8;
-      animation: umx-bounce .9s infinite;
+      animation: umx-bounce 1.2s infinite ease-in-out;
     }
     .umx-typing .dot:nth-child(2) { animation-delay: .15s; }
     .umx-typing .dot:nth-child(3) { animation-delay: .3s; }
-    @keyframes umx-bounce { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-6px)} }
-    #umx-chat-footer { padding: 12px 14px; border-top: 1px solid #e2e8f0; background: white; }
+    @keyframes umx-bounce {
+      0%, 80%, 100% { transform: translateY(0); opacity: .4; }
+      40% { transform: translateY(-4px); opacity: 1; }
+    }
+    #umx-chat-footer { padding: 12px 14px; border-top: 1px solid #d7e0e8; background: white; }
     #umx-chat-input-row { display: flex; gap: 8px; }
     #umx-chat-input {
-      flex: 1; border: 1px solid #e2e8f0; border-radius: 10px;
+      flex: 1; border: 1px solid #d7e0e8; border-radius: 10px;
       padding: 9px 13px; font-size: .88rem; outline: none; font-family: inherit;
-      resize: none; background: #f8fafc; color: #1e293b;
+      resize: none; background: #f3f6f8; color: #142033;
     }
-    #umx-chat-input:focus { border-color: #2563eb; background: white; }
+    #umx-chat-input:focus { border-color: #0f766e; background: white; }
     #umx-chat-send {
-      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      background: linear-gradient(135deg, #0f766e, #2dd4bf);
       border: none; border-radius: 10px; padding: 9px 14px;
       cursor: pointer; color: white; display: flex; align-items: center; justify-content: center;
     }
@@ -114,13 +118,13 @@
     #umx-chat-send svg { width: 18px; height: 18px; fill: white; }
     #umx-tg-link {
       display: flex; align-items: center; justify-content: center; gap: 6px;
-      margin-top: 10px; color: #2563eb; font-size: .78rem; text-decoration: none; font-weight: 500;
+      margin-top: 10px; color: #0f766e; font-size: .78rem; text-decoration: none; font-weight: 600;
     }
     #umx-tg-link:hover { text-decoration: underline; }
   `;
   document.head.appendChild(style);
 
-  const tgHref = SITE === 'msp'
+  const tgHref = SITE === 'en'
     ? 'https://t.me/mamspnow'
     : 'https://wa.me/+524661470586?text=Hola%20MA%20MSP';
 
@@ -151,8 +155,8 @@
           <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
         </button>
       </div>
-      <a href="${tgHref}" target="_blank" id="umx-tg-link">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="#2563eb"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.927 14.144l-2.95-.924c-.641-.2-.653-.641.136-.953l11.57-4.461c.537-.194 1.006.131.836.947l-.625.468z"/></svg>
+      <a href="${tgHref}" target="_blank" rel="noopener" id="umx-tg-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#0f766e"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.927 14.144l-2.95-.924c-.641-.2-.653-.641.136-.953l11.57-4.461c.537-.194 1.006.131.836.947l-.625.468z"/></svg>
         ${lang.telegram}
       </a>
     </div>`;
@@ -216,7 +220,7 @@
       addMessage(data.reply, 'bot');
     } catch {
       hideTyping();
-      addMessage(lang.fallback || 'Error — please try again.', 'bot');
+      addMessage(lang.fallback, 'bot');
     }
   }
 

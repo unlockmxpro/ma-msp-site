@@ -3,355 +3,253 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MA MSP — Marcus Aurelius MSP IT Services. Ciberseguridad avanzada, gestión de dispositivos y soporte IT para escuelas, PYMEs y empresas.">
-  <title>MA MSP — Marcus Aurelius MSP IT Services</title>
+  <meta name="description" content="MA MSP — servicios de ciberseguridad MSP para entornos pequeños, medianos y grandes. EE.UU., Canadá y México. Monitoreo, hardening STIG y soluciones móviles iOS/Android.">
+  <title>MA MSP — Ciberseguridad MSP | US · Canada · México</title>
+  <link rel="canonical" href="https://mamsp.it.com/">
+  <link rel="alternate" hreflang="es-MX" href="https://mamsp.it.com/">
+  <link rel="alternate" hreflang="en-US" href="https://mamsp.it.com/en/">
   <link rel="icon" href="img/favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
   <link rel="manifest" href="img/site.webmanifest">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- NAVBAR -->
 <nav class="navbar">
   <div class="container">
     <a class="logo" href="index.html">MA<span>MSP</span></a>
     <ul class="nav-links">
       <li><a href="index.html" class="active">Inicio</a></li>
       <li><a href="ciberseguridad.html">Ciberseguridad</a></li>
-      <li><a href="soluciones-moviles.html">Soluciones Móviles</a></li>
-      <li><a href="#soluciones">Soluciones</a></li>
+      <li><a href="soluciones-moviles.html">Móvil</a></li>
       <li><a href="planes.html">Planes</a></li>
       <li><a href="contacto.html" class="btn-nav">Cotización</a></li>
-      <li><a href="en/index.html" class="lang-switch">EN</a></li>
+      <li class="lang-switch" aria-label="Idioma / Language">
+        <a href="index.html" class="active">ES</a>
+        <a href="en/index.html">EN</a>
+      </li>
     </ul>
-    <div class="hamburger"><span></span><span></span><span></span></div>
+    <div class="hamburger" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></div>
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
   <div class="container">
     <div class="hero-content">
-      <div class="hero-badge">Marcus Aurelius MSP IT Services</div>
-      <h1>MA <span class="gradient-text">MSP</span></h1>
-      <p>Ciberseguridad avanzada, gestión de dispositivos y soporte IT para escuelas, PYMEs y empresas.</p>
+      <div class="hero-badge">US · Canada · México</div>
+      <p class="hero-brand">MA<span>MSP</span></p>
+      <h1>Ciberseguridad MSP para negocios en EE.UU., Canadá y México.</h1>
+      <p>Planes claros para entornos pequeños, medianos y grandes — monitoreo con nuestras herramientas, endurecimiento de servidores tipo STIG y soporte bilingüe.</p>
       <div class="hero-buttons">
-        <a href="contacto.html" class="btn-primary">Cotización Gratuita</a>
-        <a href="#servicios" class="btn-secondary">Ver Servicios</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat"><span>24/7</span><p>Soporte</p></div>
-        <div class="stat"><span>100%</span><p>Protegido</p></div>
-        <div class="stat"><span>+500</span><p>Clientes</p></div>
-        <div class="stat"><span>$0</span><p>Costo Auditoría</p></div>
+        <a href="contacto.html" class="btn-primary">Cotización gratuita</a>
+        <a href="planes.html" class="btn-secondary">Ver planes</a>
       </div>
     </div>
   </div>
+  <div class="hero-presence" aria-hidden="true"></div>
 </section>
 
-<!-- SERVICIOS -->
 <section id="servicios" class="services">
   <div class="container">
     <div class="section-header">
-      <h2>Nuestros <span class="gradient-text">Servicios</span></h2>
-      <p>Ciberseguridad y gestión de dispositivos pensadas para escuelas, PYMEs y empresas</p>
+      <h2>Servicios de <span class="gradient-text">ciberseguridad MSP</span></h2>
+      <p>Un stack propio para detectar, endurecer y operar — sin depender de un solo vendor de endpoint.</p>
     </div>
     <div class="services-grid">
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
-        <h3>Ciberseguridad Avanzada</h3>
-        <p>Antivirus de última generación, protección contra ransomware, exploits y amenazas web en tiempo real con ThreatDown, desplegado a escala en toda tu organización.</p>
+        <h3>Detección y respuesta</h3>
+        <p>Monitoreo continuo, alertas en tiempo real (incl. WhatsApp) y remediación guiada con nuestra plataforma de seguridad.</p>
         <a href="ciberseguridad.html">Ver detalles →</a>
       </div>
       <div class="service-card">
-        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
-        <h3>Gestión y Reparación de Flotas</h3>
-        <p>Mantenimiento, reparación y liberación SIM/eSIM/IMEI para flotas de laptops, Chromebooks y celulares de escuelas y empresas. Soporte en volumen con tiempos de respuesta garantizados.</p>
-        <a href="desbloqueos.html">Solicitar →</a>
+        <div class="service-icon"><i class="fas fa-server"></i></div>
+        <h3>Benchmarking de servidores</h3>
+        <p>Auditorías y endurecimiento alineados a STIG / baselines DoD: baselines, gaps y remediación priorizada.</p>
+        <a href="ciberseguridad.html#stig">Cómo STIGeamos →</a>
       </div>
       <div class="service-card">
-        <div class="service-icon"><i class="fas fa-eye"></i></div>
-        <h3>Monitoreo Continuo</h3>
-        <p>Escaneos automáticos 24/7, detección proactiva de amenazas y alertas en tiempo real en todos los dispositivos de tu red institucional.</p>
-        <a href="planes.html">Ver planes →</a>
+        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+        <h3>Soluciones móviles</h3>
+        <p>Gestión y soporte iOS / Android para flotas y usuarios — legado grandfathered como mobile solutions.</p>
+        <a href="soluciones-moviles.html">Ver móvil →</a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-network-wired"></i></div>
-        <h3>Protección de Red</h3>
-        <p>Filtrado DNS, protección web y seguridad perimetral para los campus y oficinas de tu escuela o negocio contra intrusiones externas.</p>
+        <h3>Red y perímetro</h3>
+        <p>Filtrado DNS, higiene de red y controles perimetrales para oficinas y entornos híbridos.</p>
         <a href="contacto.html">Consultar →</a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
-        <h3>Backup y Recuperación</h3>
-        <p>Copias de seguridad automáticas y planes de continuidad ante ransomware o pérdida de datos críticos de estudiantes, clientes o empleados.</p>
+        <h3>Backup y recuperación</h3>
+        <p>Copias verificables y planes de recuperación ante ransomware o pérdida de datos críticos.</p>
         <a href="planes.html">Ver planes →</a>
       </div>
       <div class="service-card">
         <div class="service-icon"><i class="fas fa-headset"></i></div>
-        <h3>Soporte Prioritario</h3>
-        <p>Cuenta dedicada para tu institución u organización vía WhatsApp, email o llamada. Respuesta rápida ante incidentes de seguridad.</p>
+        <h3>Soporte bilingüe</h3>
+        <p>Atención en español e inglés para operaciones en EE.UU., Canadá y México.</p>
         <a href="contacto.html">Contactar →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SOLUCIONES POR SECTOR -->
-<section id="soluciones" class="solutions">
-  <div class="container">
-    <div class="section-header">
-      <h2>Soluciones <span class="gradient-text">por Sector</span></h2>
-      <p>Protección y soporte IT diseñados para las necesidades de tu organización</p>
-    </div>
-    <div class="solutions-grid">
-      <div class="solution-card">
-        <div class="solution-icon"><i class="fas fa-graduation-cap"></i></div>
-        <h3>Escuelas y Distritos</h3>
-        <p>Gestión de flotas de Chromebooks y laptops, filtrado de contenido y soporte a profesores y personal IT.</p>
-        <ul class="solution-list">
-          <li><i class="fas fa-check"></i> Reparaciones en volumen con SLA garantizado</li>
-          <li><i class="fas fa-check"></i> Filtrado de contenido y cumplimiento</li>
-          <li><i class="fas fa-check"></i> Facturación simplificada por distrito</li>
-        </ul>
-        <a href="contacto.html" class="btn-outline">Cotización para tu Escuela</a>
-      </div>
-      <div class="solution-card">
-        <div class="solution-icon"><i class="fas fa-building"></i></div>
-        <h3>PYMEs</h3>
-        <p>Ciberseguridad asequible sin necesidad de un departamento de IT dedicado.</p>
-        <ul class="solution-list">
-          <li><i class="fas fa-check"></i> Planes escalables por endpoint</li>
-          <li><i class="fas fa-check"></i> Soporte remoto y en sitio</li>
-          <li><i class="fas fa-check"></i> Protección de datos de clientes</li>
-        </ul>
-        <a href="contacto.html" class="btn-outline">Cotización para tu Negocio</a>
-      </div>
-      <div class="solution-card enterprise-solution">
-        <div class="solution-icon"><i class="fas fa-industry"></i></div>
-        <h3>Empresas</h3>
-        <p>SOC 24/7, SLAs personalizados y gestión multi-sede para operaciones grandes o complejas.</p>
-        <ul class="solution-list">
-          <li><i class="fas fa-check"></i> Gestión multi-sede centralizada</li>
-          <li><i class="fas fa-check"></i> SLA e integración con tu equipo IT interno</li>
-          <li><i class="fas fa-check"></i> Cotización personalizada, sin precio fijo</li>
-        </ul>
-        <a href="contacto.html" class="btn-primary">Hablar con Ventas</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- THREATDOWN -->
-<section class="dark-section">
+<section class="dark-section" id="stig">
   <div class="container">
     <div class="two-col">
       <div class="two-col-text">
-        <div class="hero-badge" style="margin-bottom:20px;">Partner Autorizado</div>
-        <h2 style="color:var(--white); font-size:2rem; font-weight:800; margin-bottom:16px;">ThreatDown<br><span class="gradient-text">by Malwarebytes</span></h2>
-        <p style="color:#94a3b8; margin-bottom:24px;">Somos partner autorizado de ThreatDown, la plataforma de seguridad endpoint empresarial impulsada por Malwarebytes. Protección real para negocios y hogares a precios accesibles.</p>
+        <div class="hero-badge" style="margin-bottom:20px;">Server benchmarking</div>
+        <h2>Endurecimiento tipo <span class="gradient-text">STIG / DoD</span></h2>
+        <p style="color:#9db0c4; margin-bottom:24px;">Aplicamos la misma disciplina de hardening que usamos en entornos exigentes: inventariar controles, medir desviaciones y cerrar gaps en servidores Windows y Linux.</p>
         <ul class="feature-list">
-          <li><i class="fas fa-check"></i> Antivirus y anti-ransomware de próxima generación</li>
-          <li><i class="fas fa-check"></i> Filtrado DNS y protección web</li>
-          <li><i class="fas fa-check"></i> EDR con análisis de comportamiento</li>
-          <li><i class="fas fa-check"></i> Rollback de ransomware (7 días)</li>
-          <li><i class="fas fa-check"></i> Gestión centralizada en la nube</li>
+          <li><i class="fas fa-check"></i> Baselines STIG / CIS alineados al riesgo del negocio</li>
+          <li><i class="fas fa-check"></i> Reportes claros de cumplimiento y remediación</li>
+          <li><i class="fas fa-check"></i> Re-benchmark periódico para no perder postura</li>
+          <li><i class="fas fa-check"></i> Encaja en planes Mid y Large</li>
         </ul>
-        <a href="planes.html" class="btn-primary">Ver Planes ThreatDown</a>
+        <a href="contacto.html" class="btn-primary">Pedir evaluación de servidores</a>
       </div>
-      <div style="display:flex; justify-content:center; align-items:center;">
-        <div style="width:240px; height:240px; border-radius:50%; background:rgba(37,99,235,0.15); border:2px solid rgba(56,189,248,0.3); display:flex; flex-direction:column; align-items:center; justify-content:center;">
-          <i class="fas fa-shield-alt" style="font-size:5rem; color:var(--accent); margin-bottom:12px;"></i>
-          <span style="font-size:0.85rem; font-weight:700; color:var(--accent); letter-spacing:3px;">PROTEGIDO</span>
+      <div class="icon-grid" style="grid-template-columns:1fr 1fr;">
+        <div class="icon-card" style="border-color:rgba(255,255,255,0.12);">
+          <i class="fas fa-clipboard-check" style="color:var(--accent);"></i>
+          <h3 style="color:var(--white);">Baseline</h3>
+          <p style="color:#7f93a8;">Definimos el estándar que debe cumplir cada host.</p>
+        </div>
+        <div class="icon-card" style="border-color:rgba(255,255,255,0.12);">
+          <i class="fas fa-search" style="color:var(--accent);"></i>
+          <h3 style="color:var(--white);">Scan</h3>
+          <p style="color:#7f93a8;">Medimos desviaciones y priorizamos por impacto.</p>
+        </div>
+        <div class="icon-card" style="border-color:rgba(255,255,255,0.12);">
+          <i class="fas fa-wrench" style="color:var(--accent);"></i>
+          <h3 style="color:var(--white);">Remediate</h3>
+          <p style="color:#7f93a8;">Cerramos controles sin romper operaciones.</p>
+        </div>
+        <div class="icon-card" style="border-color:rgba(255,255,255,0.12);">
+          <i class="fas fa-sync" style="color:var(--accent);"></i>
+          <h3 style="color:var(--white);">Re-check</h3>
+          <p style="color:#7f93a8;">Volvemos a medir para sostener el benchmark.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PLANES RESUMEN -->
 <section class="pricing">
   <div class="container">
     <div class="section-header">
-      <h2>Planes <span class="gradient-text">de Protección</span></h2>
-      <p>Niveles de seguridad profesional. Sin costos ocultos.</p>
+      <h2>Planes simples por <span class="gradient-text">tamaño de entorno</span></h2>
+      <p>Small, Mid y Large — sin menús confusos de add-ons. Cotizamos según hosts, servidores y alcance.</p>
     </div>
     <div class="pricing-grid">
       <div class="pricing-card">
         <div class="pricing-header">
-          <h3>Starter</h3>
-          <div class="price">
-            <span class="quote">Cotización Personalizada</span>
-          </div>
+          <h3>Small</h3>
+          <div class="price-label">Oficinas chicas · startups</div>
+          <div class="price"><span>Desde cotización</span></div>
         </div>
         <ul>
-          <li><i class="fas fa-check"></i> Next-Gen AV + Anti-ransomware</li>
-          <li><i class="fas fa-check"></i> Protección web en tiempo real</li>
-          <li><i class="fas fa-check"></i> Bloqueo de exploits</li>
-          <li><i class="fas fa-check"></i> Remediación end-to-end</li>
+          <li><i class="fas fa-check"></i> Monitoreo esencial de endpoints</li>
+          <li><i class="fas fa-check"></i> Alertas y soporte bilingüe</li>
+          <li><i class="fas fa-check"></i> Hardening básico de estaciones</li>
+          <li><i class="fas fa-check"></i> Reporte mensual de postura</li>
         </ul>
-        <a href="contacto.html" class="btn-outline">Solicitar Cotización</a>
+        <a href="contacto.html" class="btn-outline">Elegir Small</a>
       </div>
       <div class="pricing-card featured">
-        <div class="popular-badge">Recomendado</div>
+        <div class="popular-badge">Más elegido</div>
         <div class="pricing-header">
-          <h3>Pro</h3>
-          <div class="price">
-            <span class="quote">Cotización Personalizada</span>
-          </div>
+          <h3>Mid</h3>
+          <div class="price-label">Crecimiento · multi-sitio</div>
+          <div class="price"><span>Desde cotización</span></div>
         </div>
         <ul>
-          <li><i class="fas fa-check"></i> Todo de Starter</li>
-          <li><i class="fas fa-check"></i> EDR con IA y comportamiento</li>
-          <li><i class="fas fa-check"></i> Rollback de ransomware 7 días</li>
-          <li><i class="fas fa-check"></i> Aislamiento de dispositivo</li>
+          <li><i class="fas fa-check"></i> Todo de Small</li>
+          <li><i class="fas fa-check"></i> Benchmarking de servidores</li>
+          <li><i class="fas fa-check"></i> Controles de red y backup</li>
+          <li><i class="fas fa-check"></i> Respuesta prioritaria a incidentes</li>
         </ul>
-        <a href="contacto.html" class="btn-primary">Solicitar Cotización</a>
+        <a href="contacto.html" class="btn-primary">Elegir Mid</a>
       </div>
-      <div class="pricing-card enterprise">
+      <div class="pricing-card">
         <div class="pricing-header">
-          <h3>Enterprise</h3>
-          <div class="price">
-            <span class="quote">Cotización Personalizada</span>
-          </div>
+          <h3>Large</h3>
+          <div class="price-label">Empresas · compliance</div>
+          <div class="price"><span>Desde cotización</span></div>
         </div>
         <ul>
-          <li><i class="fas fa-check"></i> Todo de Pro</li>
-          <li><i class="fas fa-check"></i> SOC humano 24/7/365</li>
-          <li><i class="fas fa-check"></i> Threat hunting proactivo</li>
-          <li><i class="fas fa-check"></i> SLA y gestión multi-sede</li>
+          <li><i class="fas fa-check"></i> Todo de Mid</li>
+          <li><i class="fas fa-check"></i> STIG / DoD-style continuous hardening</li>
+          <li><i class="fas fa-check"></i> Operación 24/7 y threat hunting</li>
+          <li><i class="fas fa-check"></i> Informes ejecutivos y playbooks</li>
         </ul>
-        <a href="contacto.html" class="btn-outline">Solicitar Cotización</a>
+        <a href="contacto.html" class="btn-outline">Elegir Large</a>
       </div>
     </div>
-    <p class="pricing-note">Cotización personalizada según el número de endpoints y las necesidades de tu organización. <a href="planes.html" style="color:var(--primary);">Ver todos los detalles →</a></p>
+    <p class="pricing-note"><a href="planes.html" style="color:var(--primary); font-weight:700;">Comparar planes en detalle →</a></p>
   </div>
 </section>
 
-<!-- CTA -->
 <section class="cta-band">
   <div class="container">
-    <h2>¿Listo para proteger tus dispositivos?</h2>
-    <p>Auditoría gratuita sin compromiso. Te contactamos en menos de 24 horas.</p>
-    <a href="contacto.html" class="btn-white">Contáctanos Ahora</a>
+    <h2>¿Listo para profesionalizar tu postura?</h2>
+    <p>Auditoría inicial sin compromiso. Te respondemos en menos de 24 horas.</p>
+    <a href="contacto.html" class="btn-white">Hablar con MA MSP</a>
   </div>
 </section>
 
-<!-- TECNOLOGÍAS Y CERTIFICACIONES -->
-<section class="tech-stack">
-  <div class="container">
-    <div class="section-header">
-      <h2>Tecnologías y <span class="gradient-text">Certificaciones</span></h2>
-      <p>Trabajamos y estamos certificados en las plataformas líderes de virtualización, ciberseguridad, monitoreo de red y servidores</p>
-    </div>
-    <div class="cert-banner">
-      <i class="fas fa-certificate"></i>
-      <span><strong>CompTIA Security+ Certified</strong> — formación profesional verificada en fundamentos de ciberseguridad</span>
-    </div>
-
-    <div class="tech-category">
-      <h3><i class="fas fa-server"></i> Virtualización</h3>
-      <div class="tech-grid">
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/vmware.svg" alt="" onerror="this.remove()"><span>VMware</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/nutanix.svg" alt="" onerror="this.remove()"><span>Nutanix</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/proxmox.svg" alt="" onerror="this.remove()"><span>Proxmox</span></div>
-      </div>
-    </div>
-
-    <div class="tech-category">
-      <h3><i class="fas fa-shield-halved"></i> Ciberseguridad</h3>
-      <div class="tech-grid">
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/malwarebytes.svg" alt="" onerror="this.remove()"><span>Malwarebytes</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/eset.svg" alt="" onerror="this.remove()"><span>ESET</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/mcafee.svg" alt="" onerror="this.remove()"><span>McAfee</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/microsoft-defender.svg" alt="" onerror="this.remove()"><span>Microsoft Defender</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/trellix.svg" alt="" onerror="this.remove()"><span>Trellix</span></div>
-      </div>
-    </div>
-
-    <div class="tech-category">
-      <h3><i class="fas fa-filter"></i> Privacidad y Control Parental</h3>
-      <div class="tech-grid">
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/pihole.svg" alt="" onerror="this.remove()"><span>Pi-hole</span></div>
-        <div class="tech-badge"><i class="fas fa-user-shield tech-icon"></i><span>Bloqueo de Contenido Adulto / Control Parental</span></div>
-      </div>
-    </div>
-
-    <div class="tech-category">
-      <h3><i class="fas fa-chart-line"></i> Monitoreo de Red</h3>
-      <div class="tech-grid">
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/cisco.svg" alt="" onerror="this.remove()"><span>Cisco</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/netdata.svg" alt="" onerror="this.remove()"><span>Netdata</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/zabbix.svg" alt="" onerror="this.remove()"><span>Zabbix</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/solarwinds.svg" alt="" onerror="this.remove()"><span>SolarWinds</span></div>
-      </div>
-    </div>
-
-    <div class="tech-category">
-      <h3><i class="fas fa-hard-drive"></i> Plataformas de Servidor</h3>
-      <div class="tech-grid">
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/windows-server.svg" alt="" onerror="this.remove()"><span>Windows Server</span></div>
-        <div class="tech-badge"><img class="tech-logo" src="img/brands/rhel.svg" alt="" onerror="this.remove()"><span>Red Hat Enterprise Linux</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo" href="index.html">MA<span>MSP</span></a>
-        <p>Marcus Aurelius MSP IT Services. Ciberseguridad avanzada y gestión de dispositivos para escuelas, PYMEs y empresas.</p>
+        <p>Servicios de ciberseguridad MSP para EE.UU., Canadá y México. Stack propio, planes claros y endurecimiento de servidores.</p>
         <div class="footer-social">
-          <a href="https://www.facebook.com/people/Unlock-Mx-Pro-Soluciones-Sim/100063644769403/" target="_blank"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://wa.me/+524661470586" target="_blank"><i class="fab fa-whatsapp"></i></a>
-          <a href="mailto:unlockmxpro@gmail.com"><i class="fas fa-envelope"></i></a>
+          <a href="https://wa.me/+524661470586" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:info@mamsp.it.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
       <div class="footer-links">
         <h4>Servicios</h4>
         <ul>
           <li><a href="ciberseguridad.html">Ciberseguridad</a></li>
-          <li><a href="soluciones-moviles.html">Soluciones Móviles</a></li>
-          <li><a href="desbloqueos.html">Desbloqueos</a></li>
-          <li><a href="desbloqueos.html">Reparaciones</a></li>
-          <li><a href="planes.html">Planes Mensuales</a></li>
+          <li><a href="soluciones-moviles.html">Soluciones móviles</a></li>
+          <li><a href="planes.html">Planes</a></li>
         </ul>
       </div>
       <div class="footer-links">
         <h4>Empresa</h4>
         <ul>
           <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="planes.html">Precios</a></li>
           <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="ciberseguridad.html">ThreatDown Partner</a></li>
+          <li><a href="en/index.html">EN / North America</a></li>
         </ul>
       </div>
       <div class="footer-links">
         <h4>Contacto</h4>
         <ul>
-          <li><a href="mailto:unlockmxpro@gmail.com">unlockmxpro@gmail.com</a></li>
+          <li><a href="mailto:info@mamsp.it.com">info@mamsp.it.com</a></li>
           <li><a href="https://wa.me/+524661470586">+52 466 147 0586</a></li>
+          <li><span>US · Canada · México</span></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 MA MSP — Marcus Aurelius MSP IT Services. Todos los derechos reservados.</p>
-      <p><a href="privacy.html" style="color:inherit;">Privacy Policy</a> · ThreatDown es marca registrada de Malwarebytes Inc.</p>
+      <p>&copy; 2026 MA MSP. Todos los derechos reservados.</p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
     </div>
   </div>
 </footer>
 
-<!-- WhatsApp flotante -->
-<a href="https://wa.me/+524661470586?text=Hola%20MA%20MSP,%20quiero%20una%20cotización%20gratuita" class="wa-float" target="_blank">
+<a href="https://wa.me/+524661470586?text=Hola%20MA%20MSP,%20quiero%20una%20cotizaci%C3%B3n" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
   <i class="fab fa-whatsapp"></i>
 </a>
 
+<script src="js/site.js" defer></script>
 <script src="js/chat-widget.js" defer></script>
 </body>
 </html>
