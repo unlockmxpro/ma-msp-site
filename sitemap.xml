@@ -90,4 +90,18 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://mamsp.it.com/bazzuka.html</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mamsp.it.com/bazzuka.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mamsp.it.com/en/bazzuka.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mamsp.it.com/en/bazzuka.html</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://mamsp.it.com/bazzuka.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mamsp.it.com/en/bazzuka.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
